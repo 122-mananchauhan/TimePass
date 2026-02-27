@@ -1,0 +1,203 @@
+Linux is a kernel 
+
+kernel is a connection b/w OS  and hardware.
+
+kernel is a core of OS
+
+UNIX  is  a OS. 
+-----------------------------------------------------------------------------------------------------
+UNIX  -> it is a CLI based Operating System
+	-> IT is usually used  now to manage servers, we cannot use it for single pc or smaller setup. It usually used by Larger servers and systems.
+
+
+SYSTEM -> it is not free
+	     -> it is not open source
+
+LINUX -> It is a CLI based kernel
+	-> kernel is a bridge b/w your OS and a hardware.
+	-> kernel is a core of an OS.
+	-> there are various OS which uses LINUX as kernel like PARROT OS ,KALI LINUX,FEDORA,RED HAT,ETC.
+
+KALI LINUX -> it is a pen-testing oriented OS.
+		-> it is usually used by cyber experts for presenting, BUG hunting, Forensic investigation and to perform multiple attacks and test the networks. 
+--------------------------------------------------------------------------------------------------------------------------------
+
+There are two methods to install LINUX in our System
+
+1). Dual Boot -> TO install 2 OS in a device.
+ -> We can add two OS in a hard disk of a device
+
+2). Virtual MACHINES -> A software inside a device which is used to host an OS.
+
+How to install kali Linux.
+
+1). open google and search "Download virtual box" or open the LINK.
+2). Now ,download VB as per your device and also download the extension pack for it.
+3). Install VB (a simple process). and click on the menu button beside the tools and select extension, click there on add file and add the extension file by going to its path.
+4). search download KALI LINUX by going to kali website.
+5). click on the VB and inside it click on VB to get KALI for virtual.
+6). Now after downloading extract that file and you will have an .ova file.
+7). In VB click on import appliance and then select the .ova file kali by going to its path.
+8). select kali and it will start installing.
+9). done.
+-----------------------------------------------------------------------------------------------------------
+12-4-25
+------------------WINDOWS COMMAND-----------------------
+
+1-> Systeminfo: to get whole info about system.
+2-> ipconfig : get Ip of the system.
+3-> ping youtube.com : gets the Ip address  domain of the particular website.
+4-> cls : clear the CMD prompt.
+5-> dir : no. of files available on the system 
+6-> cd folder_name:
+7-> cd.. : exit the folder
+8-> mkdir folder_name : to create the folder
+9-> rmdir : to remove/delete the folder.
+
+10-> whoami: to know the current sys user name.
+11-> net user :  to know abt of no. of user in the system.
+12-> net user User_name : to change the pass of the system.
+13-> netsh wlan show profile : to show the wifi 
+14-> netsh wlan show profile name = "router name" key = clear
+
+-----------------------------LINUX COMMAND-------------------------
+
+1-> sudo su : to switch form normal linux to root linux.
+2-> exit: back from root linux to home linux.
+3-> clear : used to clear everything on the cmd.
+4-> ifconfig : used to get the ip of linux.
+5-> history: shows previously used cmds.
+6-> passwd: to change the password of linux.
+7-> pwd: shows the current directory.
+8-> ls: shows the folder on the linux.
+9-> ls -a :shows the hidden directory of linux.
+10-> --help--/--h: to get info abt the use of major cmd with sub cmd.
+11-> cd folder_name:  to go inside the folder.
+12-> .. : to get back  from the folder.
+13->  mkdir : to create the folder.
+14-> rmdir : to remove the folder.
+15-> nano : to create the file with and extension.
+16-> cat file_name: to read inside the file.
+17-> rm -r file_name: to remove the file.
+18->chmod +x file.sh:   
+./install.sh OR bash install.sh : it is used to run the file.
+19-> ifconfig eth0 down
+macchanger -r eth0
+ifconfig eht0 up
+
+20-> ifconfig eth0 down
+macchanger -r eth0
+ifconfig eht0 up
+
+--------------------------------------------------------------------------------------------
+practical 2
+
+1->nano prac2.sh
+2-> file opens 
+code:
+number1=50
+number2=40
+echo "the sum is $((number1+number2))"
+
+ctrl+s ctrl+x
+
+----------practical-2c-----------
+
+echo "enter your name"
+read name
+echo "enter your age"
+read age
+echo "your name is $name and age is $age"
+
+----------Practical 3-----------------------
+
+The User Inputed Values.
+
+echo "enter 1st number"
+read num1
+echo "enter 2nd number"
+read num2
+sum1 = $((num1+num2))
+echo "the sum is $sum1"
+
+------------------Practical 4-----------------
+
+#!/bin/bash
+
+echo "enter the number"
+read n
+
+
+sum1=0
+for((i=0;i<=n;i++))
+do
+ sum1=$((sum1+i))
+done
+echo "the sum is $sum1"
+
+----------------------Practical 5---------------
+palindrome number 
+Ex--> Armstrong number
+
+---------------------Practical 6-------------------------                                                                                                        
+#!/bin/bash
+
+hour=$(date +%H) 
+
+if [ $hour -gt 5 ] && [ $hour -lt 12 ]
+then
+echo "good morning"
+
+elif [ $hour -gt 12 ] && [ $hour -lt 17 ]
+then 
+echo "good afternoon"
+
+elif [ $hour -gt 17 ] && [ $hour -lt 22 ]
+then
+echo "good evening"
+
+else
+echo "go to sleep"
+
+fi
+
+date wala bhi likhna h prefer "Prac4b on Linux"
+
+---prac8-----
+greatest number and smallest number
+
+-----prac10-------
+file found or not
+
+-------------------------Practical 9--------------------
+patterns 3 types to be done
+
+---------------------------------------------------------------------- 
+virus:
+attrib +H +R +S /S /D e:/"*"
+attrib -H -R -S /S /D e:/"*"
+
+---------------------------------------------------------------
+
+-d  --> used to check weather dir exist or not
+-s --> used to check weather the  given file is empty or not 
+
+fork -> it will mention out 
+
+------------------------------------------------------------------------practical-7----------------
+
+nano prac7.sh
+
+#include <stdio.h>
+#include <unistd.h>
+
+int main()
+{
+  int pid = fork();
+
+}
+
+gcc prac7.c
+
+---------------------------------------------
+implementation of round robin 
